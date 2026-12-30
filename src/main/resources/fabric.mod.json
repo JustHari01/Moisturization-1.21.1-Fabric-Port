@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "moisturization",
+  "version": "${version}",
+  "name": "Moisturization (UNOFFICIAL)",
+  "description": "Modifies how farmland works and adds sprinklers.",
+  "authors": [
+    "RandomMcSomethin"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/moisturization/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "client": [
+      "io.github.randommcsomethin.moisturization.client.MoisturizationClient"
+    ],
+    "main": [
+      "io.github.randommcsomethin.moisturization.Moisturization"
+    ],
+    "modmenu": [
+      "io.github.randommcsomethin.moisturization.config.ModMenuIntegration"
+    ]
+  },
+  "mixins": [
+    "moisturization.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "fabric-api": "*",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "cloth-config": ">=15.0.140"
+  },
+  "contributors": [
+    "JustHari01"
+  ]
+}
